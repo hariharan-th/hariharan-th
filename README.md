@@ -22,6 +22,7 @@
 - B.E. in Electronics and Communication Engineering
 - Interested in embedded systems, IoT, sensor-based safety, signal processing, and applied machine learning
 - Currently learning embedded AI and signal processing
+- Developing a PX4-based Parrot minidrone controller for visual line following and marker-based landing
 - Open to research collaboration and engineering projects
 
 ## Skills & Technologies
@@ -50,6 +51,7 @@
 
 | Project | What it explores |
 | --- | --- |
+| [PX4 Minidrone Line Following & Auto Landing](https://github.com/hariharan-th/px4-minidrone-line-following-landing) | MATLAB/Simulink guidance for red-line tracking, turn handling, and marker-based landing. **In development:** model integration, yaw tracking, and touchdown still need verification. |
 | [AeroSense — Gas Safety System](https://github.com/hariharan-th/Aerosense_Gas_Leakage_Detection) | ESP32-based gas sensing, automated safety response, and remote alerts. |
 | [Smart Intruder Detection](https://github.com/hariharan-th/Smart_Intruder_Detection_ESP32_CAM) | ESP32-CAM and PIR monitoring with Telegram photo alerts. |
 | [Underground Cable Fault Detection](https://github.com/hariharan-th/IoT-Underground-Cable-Fault-Detection-Localization) | ESP32 monitoring and MATLAB/Simulink fault-localization work. |
