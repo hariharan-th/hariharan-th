@@ -58,13 +58,21 @@
 | [AUV Microplastic Detection](https://github.com/hariharan-th/auv-microplastic-detection) | An optical-sensing and data-logging payload concept for an underwater vehicle. |
 | [FSO Communication — MLP Symbol Detection](https://github.com/hariharan-th/FSO_Communication_Project) | MATLAB simulations of symbol detection under atmospheric turbulence. |
 
-## GitHub Activity
+## GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/hariharan-th"><img src="https://img.shields.io/badge/Followers-493-181717?style=flat&logo=github" alt="GitHub followers"></a>&nbsp;&nbsp;
-  <a href="https://github.com/hariharan-th"><img src="https://img.shields.io/badge/Stars-389-181717?style=flat&logo=github" alt="Stars across owned repositories"></a>
+  <img width="64%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hariharan-th&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub activity over the last 31 days">
+  <img width="34%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hariharan-th&amp;theme=github_dark" alt="Public GitHub statistics">
 </p>
 
 <p align="center">
-  <em>Building practical engineering work, one prototype at a time.</em>
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hariharan-th&amp;theme=github_dark" alt="Top languages by repository">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hariharan-th&amp;theme=github_dark" alt="Top languages by commits">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hariharan-th&amp;theme=github_dark&amp;timeZone=Asia%2FKolkata" alt="Commit activity by time of day">
 </p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com/?user=hariharan-th&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak">
+</p>
+
+<p align="center"><em>Cards reflect public GitHub activity and may refresh with a short delay.</em></p>
