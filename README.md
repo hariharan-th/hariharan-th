@@ -61,7 +61,7 @@
 ## GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/hariharan-th"><img src="https://img.shields.io/github/followers/hariharan-th?label=Followers&style=flat&logo=github" alt="GitHub followers 1.3k"></a>&nbsp;&nbsp;
+  <a href="https://github.com/hariharan-th"><img src="https://img.shields.io/github/followers/hariharan-th?label=Followers&style=flat&logo=github" alt="GitHub followers"></a>&nbsp;&nbsp;
   <a href="https://github.com/hariharan-th"><img src="https://img.shields.io/github/stars/hariharan-th?affiliations=OWNER&label=Stars&style=flat&logo=github" alt="Stars across owned repositories"></a>
 </p>
 
